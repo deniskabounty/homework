@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>{% block title %}Mysite{% endblock %}</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <header class="container">
+    <nav class="nav">
+      <a href="/">Спорт: Главная страница</a>
+      <a href="/football">Футбол</a>
+      <a href="/hockey">Хоккей</a>
+      <a href="/basketball">Баскетбол</a>
+      <span class="divider">|</span>
+      <a href="/toyota">Тойота</a>
+      <a href="/honda">Хонда</a>
+      <a href="/renault">Рено</a>
+      <span class="divider">|</span>
+      <a href="/weekdays/">День недели</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="container small muted">
+    © {% now "Y" %}
+  </footer>
+</body>
+</html>
